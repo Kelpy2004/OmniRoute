@@ -99,7 +99,7 @@ omniroute pricing defaults show
 **Flags:**
 
 - `--input <p>`
-- `--output <p>`
+- `--output-price <p>`
 - `--cache-read <p>`
 - `--cache-write <p>`
 
@@ -229,10 +229,6 @@ omniroute usage logs
 ```
 
 ### `usage utilization`
-
-**Flags:**
-
-- `--api-key <k>`
 
 **Example:**
 
